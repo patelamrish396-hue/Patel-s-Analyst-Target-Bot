@@ -217,7 +217,7 @@
   },
   "APOLLOHOSP.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 9976.6
+    "prev_target_mean": 9994.833
   },
   "APOLLO.NS": {
     "seen_rating_keys": [],
@@ -397,7 +397,7 @@
   },
   "BDL.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1247.5883
+    "prev_target_mean": 1239.8235
   },
   "BEL.NS": {
     "seen_rating_keys": [],
@@ -629,7 +629,7 @@
   },
   "COFORGE.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2192.2778
+    "prev_target_mean": 2195.0557
   },
   "COHANCE.NS": {
     "seen_rating_keys": [],
@@ -653,7 +653,7 @@
   },
   "COROMANDEL.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2325.889
+    "prev_target_mean": 2328.7
   },
   "CRAFTSMAN.NS": {
     "seen_rating_keys": [],
@@ -677,7 +677,7 @@
   },
   "CYIENT.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1226.2858
+    "prev_target_mean": 1240.0952
   },
   "DCBBANK.NS": {
     "seen_rating_keys": [],
@@ -1013,7 +1013,7 @@
   },
   "HCLTECH.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1286.95
+    "prev_target_mean": 1295.575
   },
   "HDBFS.NS": {
     "seen_rating_keys": [],
@@ -1057,7 +1057,7 @@
   },
   "HEXT.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 547.5
+    "prev_target_mean": 550.55554
   },
   "HSCL.NS": {
     "seen_rating_keys": [],
@@ -1113,7 +1113,7 @@
   },
   "ICICIBANK.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1783.6097
+    "prev_target_mean": 1785.439
   },
   "ICICIGI.NS": {
     "seen_rating_keys": [],
@@ -1233,7 +1233,7 @@
   },
   "INFY.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1189.6904
+    "prev_target_mean": 1193.0238
   },
   "INOXWIND.NS": {
     "seen_rating_keys": [],
@@ -1289,7 +1289,7 @@
   },
   "JSWCEMENT.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 144.11765
+    "prev_target_mean": 143.88889
   },
   "JSWDULUX.NS": {
     "seen_rating_keys": [],
@@ -1389,7 +1389,7 @@
   },
   "KPITTECH.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 605.6191
+    "prev_target_mean": 607.2857
   },
   "KRN.NS": {
     "seen_rating_keys": [],
@@ -1449,7 +1449,7 @@
   },
   "KOTAKBANK.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 501.10526
+    "prev_target_mean": 502.6842
   },
   "KIMS.NS": {
     "seen_rating_keys": [],
@@ -1461,7 +1461,7 @@
   },
   "LTTS.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 3828.5806
+    "prev_target_mean": 3858.0967
   },
   "LGEINDIA.NS": {
     "seen_rating_keys": [],
@@ -1477,7 +1477,7 @@
   },
   "LTM.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 4513.3945
+    "prev_target_mean": 4531.1577
   },
   "LT.NS": {
     "seen_rating_keys": [],
@@ -1633,7 +1633,7 @@
   },
   "MPHASIS.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2771.6667
+    "prev_target_mean": 2777.2222
   },
   "BECTORFOOD.NS": {
     "seen_rating_keys": [],
@@ -1837,7 +1837,7 @@
   },
   "PERSISTENT.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 5810.1943
+    "prev_target_mean": 5837.972
   },
   "PETRONET.NS": {
     "seen_rating_keys": [],
@@ -2029,7 +2029,7 @@
   },
   "SBILIFE.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2243.25
+    "prev_target_mean": 2247.0
   },
   "SJVN.NS": {
     "seen_rating_keys": [],
@@ -2149,7 +2149,7 @@
   },
   "ENRIN.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 3824.2666
+    "prev_target_mean": 3774.2666
   },
   "SIEMENS.NS": {
     "seen_rating_keys": [],
@@ -2317,7 +2317,7 @@
   },
   "TCS.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2395.3901
+    "prev_target_mean": 2408.805
   },
   "TATACONSUM.NS": {
     "seen_rating_keys": [],
@@ -2341,7 +2341,7 @@
   },
   "TATASTEEL.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 209.17143
+    "prev_target_mean": 207.02856
   },
   "TATATECH.NS": {
     "seen_rating_keys": [],
@@ -2349,7 +2349,7 @@
   },
   "TECHM.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1765.1282
+    "prev_target_mean": 873.9103
   },
   "TECHNOE.NS": {
     "seen_rating_keys": [],
@@ -2393,7 +2393,7 @@
   },
   "THYROCARE.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 687.0
+    "prev_target_mean": 671.6667
   },
   "TI.NS": {
     "seen_rating_keys": [],
@@ -2641,7 +2641,7 @@
   },
   "HEGAM.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 710.0
+    "prev_target_mean": 718.3333
   },
   "AEROFLEX.NS": {
     "seen_rating_keys": [],
