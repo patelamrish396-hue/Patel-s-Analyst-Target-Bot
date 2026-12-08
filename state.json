@@ -33,7 +33,7 @@
   },
   "AUBANK.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1092.5172
+    "prev_target_mean": 1095.6207
   },
   "AWL.NS": {
     "seen_rating_keys": [],
@@ -137,7 +137,7 @@
   },
   "AETHER.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1626.7142
+    "prev_target_mean": 1567.8334
   },
   "AFCONS.NS": {
     "seen_rating_keys": [],
@@ -313,7 +313,7 @@
   },
   "AXISBANK.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1605.075
+    "prev_target_mean": 1607.575
   },
   "AZAD.NS": {
     "seen_rating_keys": [],
@@ -321,7 +321,7 @@
   },
   "BEML.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2376.4
+    "prev_target_mean": 2456.4
   },
   "BLS.NS": {
     "seen_rating_keys": [],
@@ -341,7 +341,7 @@
   },
   "BAJFINANCE.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1172.7097
+    "prev_target_mean": 1174.9678
   },
   "BAJAJFINSV.NS": {
     "seen_rating_keys": [],
@@ -365,11 +365,11 @@
   },
   "BANDHANBNK.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 186.79167
+    "prev_target_mean": 187.20833
   },
   "BANKBARODA.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 291.7647
+    "prev_target_mean": 292.20587
   },
   "BANKINDIA.NS": {
     "seen_rating_keys": [],
@@ -421,7 +421,7 @@
   },
   "BHARTIHEXA.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1900.6666
+    "prev_target_mean": 1901.3334
   },
   "BIKAJI.NS": {
     "seen_rating_keys": [],
@@ -429,7 +429,7 @@
   },
   "GROWW.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 235.83333
+    "prev_target_mean": 238.33333
   },
   "BIOCON.NS": {
     "seen_rating_keys": [],
@@ -689,7 +689,7 @@
   },
   "DOMS.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2488.5386
+    "prev_target_mean": 2513.5386
   },
   "DABUR.NS": {
     "seen_rating_keys": [],
@@ -765,7 +765,7 @@
   },
   "EICHERMOT.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 8540.625
+    "prev_target_mean": 8554.375
   },
   "ELECON.NS": {
     "seen_rating_keys": [],
@@ -853,7 +853,7 @@
   },
   "FEDERALBNK.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 370.35294
+    "prev_target_mean": 371.08823
   },
   "FIEMIND.NS": {
     "seen_rating_keys": [],
@@ -877,7 +877,7 @@
   },
   "FORTIS.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1013.95
+    "prev_target_mean": 1018.6316
   },
   "UTLSOLAR.NS": {
     "seen_rating_keys": [],
@@ -885,7 +885,7 @@
   },
   "GAIL.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 203.23334
+    "prev_target_mean": 204.06667
   },
   "GVT&D.NS": {
     "seen_rating_keys": [],
@@ -1025,7 +1025,7 @@
   },
   "HDFCBANK.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 966.075
+    "prev_target_mean": 967.325
   },
   "HDFCLIFE.NS": {
     "seen_rating_keys": [],
@@ -1093,7 +1093,7 @@
   },
   "HOMEFIRST.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1383.3478
+    "prev_target_mean": 1380.3043
   },
   "HONASA.NS": {
     "seen_rating_keys": [],
@@ -1113,7 +1113,7 @@
   },
   "ICICIBANK.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1790.1951
+    "prev_target_mean": 1792.878
   },
   "ICICIGI.NS": {
     "seen_rating_keys": [],
@@ -1129,7 +1129,7 @@
   },
   "IDFCFIRSTB.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 91.38095
+    "prev_target_mean": 91.61905
   },
   "IFBIND.NS": {
     "seen_rating_keys": [],
@@ -1209,7 +1209,7 @@
   },
   "INDIGOPNTS.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1137.7778
+    "prev_target_mean": 1126.6666
   },
   "ICIL.NS": {
     "seen_rating_keys": [],
@@ -1225,7 +1225,7 @@
   },
   "INDUSINDBK.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 966.8333
+    "prev_target_mean": 968.0833
   },
   "NAUKRI.NS": {
     "seen_rating_keys": [],
@@ -1233,7 +1233,7 @@
   },
   "INFY.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1193.2439
+    "prev_target_mean": 1193.8536
   },
   "INOXWIND.NS": {
     "seen_rating_keys": [],
@@ -1449,7 +1449,7 @@
   },
   "KOTAKBANK.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 504.26315
+    "prev_target_mean": 504.92105
   },
   "KIMS.NS": {
     "seen_rating_keys": [],
@@ -1697,7 +1697,7 @@
   },
   "NAVINFLUOR.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 9003.518
+    "prev_target_mean": 9112.138
   },
   "NAZARA.NS": {
     "seen_rating_keys": [],
@@ -1849,7 +1849,7 @@
   },
   "PHOENIXLTD.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2173.7827
+    "prev_target_mean": 2186.8262
   },
   "PWL.NS": {
     "seen_rating_keys": [],
@@ -2197,7 +2197,7 @@
   },
   "SBIN.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1232.0256
+    "prev_target_mean": 1233.4359
   },
   "SAIL.NS": {
     "seen_rating_keys": [],
@@ -2349,7 +2349,7 @@
   },
   "TECHM.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 893.8461
+    "prev_target_mean": 923.14105
   },
   "TECHNOE.NS": {
     "seen_rating_keys": [],
@@ -2489,7 +2489,7 @@
   },
   "URBANCO.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 157.88889
+    "prev_target_mean": 160.6
   },
   "USHAMART.NS": {
     "seen_rating_keys": [],
