@@ -49,7 +49,7 @@
   },
   "AARTIIND.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 537.36
+    "prev_target_mean": 537.44
   },
   "AARTIPHARM.NS": {
     "seen_rating_keys": [],
@@ -473,7 +473,7 @@
   },
   "FIRSTCRY.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 222.66667
+    "prev_target_mean": 216.66667
   },
   "BRIGADE.NS": {
     "seen_rating_keys": [],
@@ -629,7 +629,7 @@
   },
   "COFORGE.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2216.4443
+    "prev_target_mean": 2232.1667
   },
   "COHANCE.NS": {
     "seen_rating_keys": [],
@@ -701,7 +701,7 @@
   },
   "DATAPATTNS.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 4710.25
+    "prev_target_mean": 4788.5835
   },
   "DATAMATICS.NS": {
     "seen_rating_keys": [],
@@ -733,7 +733,7 @@
   },
   "DIXON.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 14216.852
+    "prev_target_mean": 14198.333
   },
   "AGARWALEYE.NS": {
     "seen_rating_keys": [],
@@ -909,7 +909,7 @@
   },
   "GABRIEL.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1690.75
+    "prev_target_mean": 1710.6666
   },
   "GRSE.NS": {
     "seen_rating_keys": [],
@@ -1697,7 +1697,7 @@
   },
   "NAVINFLUOR.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 9112.138
+    "prev_target_mean": 9141.586
   },
   "NAZARA.NS": {
     "seen_rating_keys": [],
@@ -1793,7 +1793,7 @@
   },
   "PIIND.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2214.64
+    "prev_target_mean": 2179.44
   },
   "PNBHOUSING.NS": {
     "seen_rating_keys": [],
@@ -1837,7 +1837,7 @@
   },
   "PERSISTENT.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 5861.8613
+    "prev_target_mean": 5875.75
   },
   "PETRONET.NS": {
     "seen_rating_keys": [],
@@ -2053,7 +2053,7 @@
   },
   "SRF.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2753.1853
+    "prev_target_mean": 2753.037
   },
   "LOTUSDEV.NS": {
     "seen_rating_keys": [],
@@ -2193,7 +2193,7 @@
   },
   "STARHEALTH.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 649.2273
+    "prev_target_mean": 652.63635
   },
   "SBIN.NS": {
     "seen_rating_keys": [],
@@ -2790,5 +2790,9 @@
   "CMPDI.NS": {
     "seen_rating_keys": [],
     "prev_target_mean": 295.0
+  },
+  "CMRGREEN.NS": {
+    "seen_rating_keys": [],
+    "prev_target_mean": 270.0
   }
 }
