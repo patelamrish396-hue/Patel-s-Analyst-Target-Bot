@@ -157,7 +157,7 @@
   },
   "AKUMS.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 915.0
+    "prev_target_mean": 970.0
   },
   "APLLTD.NS": {
     "seen_rating_keys": [],
@@ -265,7 +265,7 @@
   },
   "ASTRAMICRO.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1961.8334
+    "prev_target_mean": 1963.5
   },
   "ASTRAL.NS": {
     "seen_rating_keys": [],
@@ -341,7 +341,7 @@
   },
   "BAJFINANCE.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1178.8387
+    "prev_target_mean": 1183.3
   },
   "BAJAJFINSV.NS": {
     "seen_rating_keys": [],
@@ -369,7 +369,7 @@
   },
   "BANKBARODA.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 292.64706
+    "prev_target_mean": 294.2647
   },
   "BANKINDIA.NS": {
     "seen_rating_keys": [],
@@ -397,7 +397,7 @@
   },
   "BDL.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1239.8235
+    "prev_target_mean": 1237.4706
   },
   "BEL.NS": {
     "seen_rating_keys": [],
@@ -405,7 +405,7 @@
   },
   "BHARATFORG.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1935.9991
+    "prev_target_mean": 1945.2719
   },
   "BHEL.NS": {
     "seen_rating_keys": [],
@@ -481,7 +481,7 @@
   },
   "BRITANNIA.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 5683.2812
+    "prev_target_mean": 5685.7812
   },
   "MAPMYINDIA.NS": {
     "seen_rating_keys": [],
@@ -637,7 +637,7 @@
   },
   "COLPAL.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1886.8846
+    "prev_target_mean": 1887.2693
   },
   "CAMS.NS": {
     "seen_rating_keys": [],
@@ -729,7 +729,7 @@
   },
   "DIVISLAB.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 11163.393
+    "prev_target_mean": 11222.321
   },
   "DIXON.NS": {
     "seen_rating_keys": [],
@@ -801,7 +801,7 @@
   },
   "ENDURANCE.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 3070.8667
+    "prev_target_mean": 3086.2
   },
   "ENGINERSIN.NS": {
     "seen_rating_keys": [],
@@ -929,7 +929,7 @@
   },
   "GLENMARK.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2787.6365
+    "prev_target_mean": 2896.4546
   },
   "MEDANTA.NS": {
     "seen_rating_keys": [],
@@ -949,7 +949,7 @@
   },
   "GODREJCP.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1046.1471
+    "prev_target_mean": 1048.6471
   },
   "GODREJPROP.NS": {
     "seen_rating_keys": [],
@@ -1065,7 +1065,7 @@
   },
   "HINDALCO.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1113.4
+    "prev_target_mean": 1110.9
   },
   "HAL.NS": {
     "seen_rating_keys": [],
@@ -1081,7 +1081,7 @@
   },
   "HINDUNILVR.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2234.6572
+    "prev_target_mean": 2236.5144
   },
   "HINDZINC.NS": {
     "seen_rating_keys": [],
@@ -1225,7 +1225,7 @@
   },
   "INDUSINDBK.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 968.0
+    "prev_target_mean": 972.5714
   },
   "NAUKRI.NS": {
     "seen_rating_keys": [],
@@ -1337,7 +1337,7 @@
   },
   "JINDALSTEL.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1216.5483
+    "prev_target_mean": 1209.4517
   },
   "JIOFIN.NS": {
     "seen_rating_keys": [],
@@ -1489,7 +1489,7 @@
   },
   "LAURUSLABS.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2203.4285
+    "prev_target_mean": 2219.5
   },
   "LXCHEM.NS": {
     "seen_rating_keys": [],
@@ -1577,7 +1577,7 @@
   },
   "MARICO.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 970.5946
+    "prev_target_mean": 972.21625
   },
   "MARKSANS.NS": {
     "seen_rating_keys": [],
@@ -1693,7 +1693,7 @@
   },
   "NATIONALUM.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 388.2857
+    "prev_target_mean": 386.5
   },
   "NAVINFLUOR.NS": {
     "seen_rating_keys": [],
@@ -1705,7 +1705,7 @@
   },
   "NESTLEIND.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1504.5883
+    "prev_target_mean": 1506.5
   },
   "NETWEB.NS": {
     "seen_rating_keys": [],
@@ -1713,7 +1713,7 @@
   },
   "NEULANDLAB.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 24675.0
+    "prev_target_mean": 25106.25
   },
   "NEWGEN.NS": {
     "seen_rating_keys": [],
@@ -1793,7 +1793,7 @@
   },
   "PIIND.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2079.24
+    "prev_target_mean": 2015.36
   },
   "PNBHOUSING.NS": {
     "seen_rating_keys": [],
@@ -2073,7 +2073,7 @@
   },
   "SAILIFE.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1943.2858
+    "prev_target_mean": 1964.7142
   },
   "SAMHI.NS": {
     "seen_rating_keys": [],
@@ -2237,7 +2237,7 @@
   },
   "SUNPHARMA.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2107.9395
+    "prev_target_mean": 2107.3333
   },
   "SUNTV.NS": {
     "seen_rating_keys": [],
@@ -2277,7 +2277,7 @@
   },
   "SYNGENE.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 542.5
+    "prev_target_mean": 546.25
   },
   "SYRMA.NS": {
     "seen_rating_keys": [],
@@ -2321,7 +2321,7 @@
   },
   "TATACONSUM.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1232.3334
+    "prev_target_mean": 1235.1111
   },
   "TATAELXSI.NS": {
     "seen_rating_keys": [],
@@ -2473,7 +2473,7 @@
   },
   "ULTRACEMCO.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 13644.277
+    "prev_target_mean": 13682.889
   },
   "UNIONBANK.NS": {
     "seen_rating_keys": [],
@@ -2557,7 +2557,7 @@
   },
   "VOLTAS.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1242.2727
+    "prev_target_mean": 1251.1212
   },
   "WAAREEENER.NS": {
     "seen_rating_keys": [],
@@ -2613,7 +2613,7 @@
   },
   "ZENTEC.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1967.1666
+    "prev_target_mean": 2037.0
   },
   "ZENSARTECH.NS": {
     "seen_rating_keys": [],
@@ -2669,7 +2669,7 @@
   },
   "FRACTAL.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 986.1111
+    "prev_target_mean": 981.5
   },
   "EBGNG.NS": {
     "seen_rating_keys": [],
@@ -2761,7 +2761,7 @@
   },
   "VAML.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 496.2143
+    "prev_target_mean": 493.0
   },
   "TRANSRAILL.NS": {
     "seen_rating_keys": [],
