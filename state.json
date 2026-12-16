@@ -113,7 +113,7 @@
   },
   "CPPLUS.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 4412.1665
+    "prev_target_mean": 4460.857
   },
   "AVL.NS": {
     "seen_rating_keys": [],
@@ -241,7 +241,7 @@
   },
   "ARVIND.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 661.8571
+    "prev_target_mean": 664.8571
   },
   "ASAHIINDIA.NS": {
     "seen_rating_keys": [],
@@ -301,7 +301,7 @@
   },
   "DMART.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 3861.9375
+    "prev_target_mean": 3843.697
   },
   "CCAVENUE.NS": {
     "seen_rating_keys": [],
@@ -333,7 +333,7 @@
   },
   "BAJAJ-AUTO.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 12057.244
+    "prev_target_mean": 12059.073
   },
   "BAJAJELEC.NS": {
     "seen_rating_keys": [],
@@ -341,7 +341,7 @@
   },
   "BAJFINANCE.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1183.3
+    "prev_target_mean": 1188.6333
   },
   "BAJAJFINSV.NS": {
     "seen_rating_keys": [],
@@ -633,7 +633,7 @@
   },
   "COHANCE.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 510.5
+    "prev_target_mean": 516.5
   },
   "COLPAL.NS": {
     "seen_rating_keys": [],
@@ -677,7 +677,7 @@
   },
   "CYIENT.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1272.4762
+    "prev_target_mean": 1289.1428
   },
   "DCBBANK.NS": {
     "seen_rating_keys": [],
@@ -829,7 +829,7 @@
   },
   "ETERNAL.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 389.0
+    "prev_target_mean": 393.8387
   },
   "ETHOSLTD.NS": {
     "seen_rating_keys": [],
@@ -877,7 +877,7 @@
   },
   "FORTIS.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1046.1578
+    "prev_target_mean": 1048.7894
   },
   "UTLSOLAR.NS": {
     "seen_rating_keys": [],
@@ -1025,7 +1025,7 @@
   },
   "HDFCBANK.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 970.45
+    "prev_target_mean": 972.95
   },
   "HDFCLIFE.NS": {
     "seen_rating_keys": [],
@@ -1053,7 +1053,7 @@
   },
   "HEROMOTOCO.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 6077.1353
+    "prev_target_mean": 6079.838
   },
   "HEXT.NS": {
     "seen_rating_keys": [],
@@ -1137,7 +1137,7 @@
   },
   "IIFL.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 790.0
+    "prev_target_mean": 785.0
   },
   "INOXINDIA.NS": {
     "seen_rating_keys": [],
@@ -1225,7 +1225,7 @@
   },
   "INDUSINDBK.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 972.5714
+    "prev_target_mean": 981.5143
   },
   "NAUKRI.NS": {
     "seen_rating_keys": [],
@@ -1449,7 +1449,7 @@
   },
   "KOTAKBANK.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 507.8158
+    "prev_target_mean": 511.5
   },
   "KIMS.NS": {
     "seen_rating_keys": [],
@@ -1481,7 +1481,7 @@
   },
   "LT.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 4538.5713
+    "prev_target_mean": 4542.3213
   },
   "LATENTVIEW.NS": {
     "seen_rating_keys": [],
@@ -1561,7 +1561,7 @@
   },
   "MANAPPURAM.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 354.4375
+    "prev_target_mean": 345.375
   },
   "MRPL.NS": {
     "seen_rating_keys": [],
@@ -1645,7 +1645,7 @@
   },
   "MUTHOOTFIN.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2994.9092
+    "prev_target_mean": 2967.4092
   },
   "NATCOPHARM.NS": {
     "seen_rating_keys": [],
@@ -1869,7 +1869,7 @@
   },
   "PPLPHARMA.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 272.9091
+    "prev_target_mean": 275.18182
   },
   "POLYMED.NS": {
     "seen_rating_keys": [],
@@ -2193,7 +2193,7 @@
   },
   "STARHEALTH.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 652.86365
+    "prev_target_mean": 655.5909
   },
   "SBIN.NS": {
     "seen_rating_keys": [],
@@ -2297,7 +2297,7 @@
   },
   "TVSMOTOR.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 4689.5386
+    "prev_target_mean": 4694.6665
   },
   "TANLA.NS": {
     "seen_rating_keys": [],
@@ -2421,7 +2421,7 @@
   },
   "TORNTPHARM.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 5472.7856
+    "prev_target_mean": 5486.483
   },
   "TORNTPOWER.NS": {
     "seen_rating_keys": [],
@@ -2557,7 +2557,7 @@
   },
   "VOLTAS.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1251.1212
+    "prev_target_mean": 1253.8485
   },
   "WAAREEENER.NS": {
     "seen_rating_keys": [],
@@ -2649,7 +2649,7 @@
   },
   "AMAGI.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 671.6667
+    "prev_target_mean": 671.5714
   },
   "BAJAJCON.NS": {
     "seen_rating_keys": [],
