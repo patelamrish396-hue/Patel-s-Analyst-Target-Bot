@@ -97,7 +97,7 @@
   },
   "ABFRL.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 48.6
+    "prev_target_mean": 47.21429
   },
   "ABLBL.NS": {
     "seen_rating_keys": [],
@@ -389,7 +389,7 @@
   },
   "BELRISE.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 268.66666
+    "prev_target_mean": 272.16666
   },
   "BERGEPAINT.NS": {
     "seen_rating_keys": [],
@@ -589,7 +589,7 @@
   },
   "CHALET.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1035.0952
+    "prev_target_mean": 1039.409
   },
   "CHAMBLFERT.NS": {
     "seen_rating_keys": [],
@@ -1013,7 +1013,7 @@
   },
   "HCLTECH.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1313.1794
+    "prev_target_mean": 1318.0513
   },
   "HDBFS.NS": {
     "seen_rating_keys": [],
@@ -1233,7 +1233,7 @@
   },
   "INFY.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1193.8536
+    "prev_target_mean": 1193.0
   },
   "INOXWIND.NS": {
     "seen_rating_keys": [],
@@ -1741,7 +1741,7 @@
   },
   "ONGC.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 285.86206
+    "prev_target_mean": 284.2857
   },
   "OIL.NS": {
     "seen_rating_keys": [],
@@ -2109,7 +2109,7 @@
   },
   "SENCO.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 445.16666
+    "prev_target_mean": 463.2
   },
   "STYL.NS": {
     "seen_rating_keys": [],
@@ -2269,7 +2269,7 @@
   },
   "SUZLON.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 54.58333
+    "prev_target_mean": 53.54545
   },
   "SWIGGY.NS": {
     "seen_rating_keys": [],
