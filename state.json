@@ -13,7 +13,7 @@
   },
   "ACC.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1364.4166
+    "prev_target_mean": 1357.125
   },
   "ACMESOLAR.NS": {
     "seen_rating_keys": [],
@@ -441,7 +441,7 @@
   },
   "BSOFT.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 353.14285
+    "prev_target_mean": 349.57144
   },
   "BBOX.NS": {
     "seen_rating_keys": [],
@@ -629,7 +629,7 @@
   },
   "COFORGE.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2271.2974
+    "prev_target_mean": 2288.5945
   },
   "COHANCE.NS": {
     "seen_rating_keys": [],
@@ -677,7 +677,7 @@
   },
   "CYIENT.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1300.0952
+    "prev_target_mean": 1314.381
   },
   "DCBBANK.NS": {
     "seen_rating_keys": [],
@@ -733,7 +733,7 @@
   },
   "DIXON.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 14139.074
+    "prev_target_mean": 14055.259
   },
   "AGARWALEYE.NS": {
     "seen_rating_keys": [],
@@ -1013,7 +1013,7 @@
   },
   "HCLTECH.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1318.0513
+    "prev_target_mean": 1323.4359
   },
   "HDBFS.NS": {
     "seen_rating_keys": [],
@@ -1057,7 +1057,7 @@
   },
   "HEXT.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 544.1667
+    "prev_target_mean": 539.1667
   },
   "HSCL.NS": {
     "seen_rating_keys": [],
@@ -1173,7 +1173,7 @@
   },
   "INDIAMART.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1939.0
+    "prev_target_mean": 1950.1177
   },
   "INDIANB.NS": {
     "seen_rating_keys": [],
@@ -1233,7 +1233,7 @@
   },
   "INFY.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1193.0
+    "prev_target_mean": 1191.4147
   },
   "INOXWIND.NS": {
     "seen_rating_keys": [],
@@ -1265,7 +1265,7 @@
   },
   "JKCEMENT.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 5936.893
+    "prev_target_mean": 5935.4287
   },
   "JAIBALAJI.NS": {
     "seen_rating_keys": [],
@@ -1289,7 +1289,7 @@
   },
   "JSWCEMENT.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 143.61111
+    "prev_target_mean": 143.44444
   },
   "JSWDULUX.NS": {
     "seen_rating_keys": [],
@@ -1389,7 +1389,7 @@
   },
   "KPITTECH.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 614.4286
+    "prev_target_mean": 613.2381
   },
   "KRN.NS": {
     "seen_rating_keys": [],
@@ -1461,7 +1461,7 @@
   },
   "LTTS.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 3949.8708
+    "prev_target_mean": 3965.516
   },
   "LGEINDIA.NS": {
     "seen_rating_keys": [],
@@ -1477,7 +1477,7 @@
   },
   "LTM.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 4544.8423
+    "prev_target_mean": 4539.4473
   },
   "LT.NS": {
     "seen_rating_keys": [],
@@ -1609,7 +1609,7 @@
   },
   "MEESHO.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 236.73685
+    "prev_target_mean": 238.84212
   },
   "METROPOLIS.NS": {
     "seen_rating_keys": [],
@@ -1633,7 +1633,7 @@
   },
   "MPHASIS.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2784.5833
+    "prev_target_mean": 2768.1943
   },
   "BECTORFOOD.NS": {
     "seen_rating_keys": [],
@@ -1689,7 +1689,7 @@
   },
   "NH.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2319.3333
+    "prev_target_mean": 2334.7273
   },
   "NATIONALUM.NS": {
     "seen_rating_keys": [],
@@ -1701,7 +1701,7 @@
   },
   "NAZARA.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 414.1111
+    "prev_target_mean": 375.875
   },
   "NESTLEIND.NS": {
     "seen_rating_keys": [],
@@ -1837,7 +1837,7 @@
   },
   "PERSISTENT.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 5903.528
+    "prev_target_mean": 5922.5557
   },
   "PETRONET.NS": {
     "seen_rating_keys": [],
@@ -2137,7 +2137,7 @@
   },
   "SHREECEM.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 26604.756
+    "prev_target_mean": 26601.865
   },
   "SHRIRAMFIN.NS": {
     "seen_rating_keys": [],
@@ -2317,7 +2317,7 @@
   },
   "TCS.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 2442.7073
+    "prev_target_mean": 2455.5122
   },
   "TATACONSUM.NS": {
     "seen_rating_keys": [],
@@ -2349,7 +2349,7 @@
   },
   "TECHM.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 914.9487
+    "prev_target_mean": 913.0897
   },
   "TECHNOE.NS": {
     "seen_rating_keys": [],
@@ -2381,7 +2381,7 @@
   },
   "RAMCOCEM.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 922.90326
+    "prev_target_mean": 923.3226
   },
   "THERMAX.NS": {
     "seen_rating_keys": [],
@@ -2473,7 +2473,7 @@
   },
   "ULTRACEMCO.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 13681.5
+    "prev_target_mean": 13671.333
   },
   "UNIONBANK.NS": {
     "seen_rating_keys": [],
@@ -2589,7 +2589,7 @@
   },
   "WIPRO.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 175.8718
+    "prev_target_mean": 176.1282
   },
   "YATHARTH.NS": {
     "seen_rating_keys": [],
@@ -2677,7 +2677,7 @@
   },
   "GENUSPOWER.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 375.0
+    "prev_target_mean": 335.0
   },
   "HAPPYFORGE.NS": {
     "seen_rating_keys": [],
@@ -2757,7 +2757,7 @@
   },
   "UNIMECH.NS": {
     "seen_rating_keys": [],
-    "prev_target_mean": 1991.4
+    "prev_target_mean": 2130.5
   },
   "VAML.NS": {
     "seen_rating_keys": [],
